@@ -1,0 +1,40 @@
+{
+  "account": {
+    "auth": "microsoft",
+    "profilesFolder": "./auth",
+    "username": "bot-account@example.com"
+  },
+  "behavior": {
+    "autoReconnect": true,
+    "inventoryDepositAt": 32,
+    "keepFood": 8,
+    "keepScaffold": 32,
+    "maxReconnects": 20,
+    "mineBatch": 64,
+    "reconnectDelayMs": 15000
+  },
+  "bridge": {
+    "host": "127.0.0.1",
+    "port": 8791,
+    "token": ""
+  },
+  "connection": {
+    "transport": "nethernet",
+    "version": "1.26.70"
+  },
+  "edition": "bedrock-realm",
+  "owners": [
+    "YourGamertag"
+  ],
+  "realm": {
+    "id": "",
+    "invite": "",
+    "name": "Your Realm"
+  },
+  "relay": {
+    "enabled": false,
+    "url": "wss://example.com/nzey-relay/bot",
+    "token": ""
+  },
+  "auto": true
+}

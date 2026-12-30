@@ -1,0 +1,8 @@
+node_modules/
+vendor/
+auth/
+data/
+config.json
+relay-config.json
+.env
+*.log

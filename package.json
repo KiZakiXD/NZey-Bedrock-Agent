@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "bedboo": "workspace:*",
+    "mineflayer-collectblock": "1.6.0",
+    "mineflayer-pathfinder": "2.4.5",
+    "vec3": "0.1.10"
+  },
+  "description": "Headless Minecraft Bedrock Realm teammate bot",
+  "engines": {
+    "node": ">=24"
+  },
+  "main": "agent/index.js",
+  "name": "nzey-bedrock-agent",
+  "private": true,
+  "scripts": {
+    "check": "node --check agent/index.js && node --check agent/bot.js && node --check agent/skills.js && node --check agent/task-queue.js && node --check agent/blueprint-compiler.js && node --check agent/cell-actions.js && node --check relay/server.js",
+    "demo": "node agent/demo.js",
+    "setup": "node agent/setup.js",
+    "start": "node agent/index.js",
+    "test": "node --test tests/"
+  },
+  "version": "0.4.0"
+}
